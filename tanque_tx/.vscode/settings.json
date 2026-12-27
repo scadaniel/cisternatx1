@@ -31,7 +31,7 @@
   "clangd.arguments": [
     "--background-index",
     "--query-driver=**",
-    "--compile-commands-dir=c:\\rtos2026\\cisternatx1\\tanque _tx\\build"
+    "--compile-commands-dir=c:\\rtos2026\\cisternatx1\\tanque_tx\\build"
   ],
   "idf.flashType": "UART"
 }
